@@ -1,0 +1,123 @@
+/* 个人站子页专用。宽屏沿用原来的 1080px 布局和导航尺寸。 */
+body { background-color: #090e13; }
+.nav a[aria-current] { color: #5dd5ff; }
+.foot {
+    position: static;
+    height: auto;
+    line-height: 1.65;
+    margin-top: 32px;
+    background: rgba(0,0,0,.68);
+}
+.foot > div {
+    text-align: center !important;
+    color: #bdc4cb !important;
+}
+.foot > div:first-child { position: static !important; margin-bottom: 12px; }
+.foot a { color: #b9c1cb !important; }
+.foot a[href="message_board.html"] { color: #76d9f3 !important; }
+.message-form :is(input, textarea) { box-sizing: border-box; }
+.message-container { overflow-wrap: anywhere; }
+
+/* 手机沿用首页的表格列宽与字距，站名、菜单保持同一行。 */
+@media (max-width: 768px) {
+    .nav {
+        display: flex;
+        align-items: center;
+        height: 53px;
+        font-family: 'Inter', -apple-system, BlinkMacSystemFont, "Segoe UI", Roboto, "Helvetica Neue", Arial, sans-serif;
+        -webkit-text-size-adjust: 100%;
+        text-size-adjust: 100%;
+    }
+    .nav table { border-collapse: collapse; }
+    .nav td { white-space: nowrap; vertical-align: middle; padding: 0 1px; }
+    .logo img { height: 50px; width: auto; vertical-align: middle; }
+    .logo h1 {
+        display: inline-block;
+        font-size: 9.5px;
+        line-height: 1;
+        font-weight: 500;
+        margin: 0 2px;
+    }
+    .nav ul { gap: 3px; margin-left: 2px; justify-content: flex-start; }
+    .nav ul li { display: inline-block; margin: 0; }
+    .nav ul li a { position: relative; font-size: 7px; padding: 1px 2px; color: #d8d8d8; }
+    .nav ul li a:hover { color: white; }
+    /* 只向上下扩展触控范围，不改变字形和间距。 */
+    .nav a::after { content: ""; position: absolute; inset: -15px 0; }
+}
+@media (max-width: 340px) {
+    .nav ul { gap: 2px; margin-left: 0; }
+}
+/* 平板和横屏在 1080px 基准上按比例收窄原来的桌面导航。 */
+@media (768px < width < 1080px) {
+    .nav td { white-space: nowrap; }
+    .nav td:first-child { width: 13.704%; }
+    .nav td:nth-child(2) { width: 25%; }
+    .nav td:last-child { width: 58.333%; }
+    .logo img { width: 13.704vw; }
+    .logo h1 { font-size: 2.778vw; }
+    .nav ul li { margin: 0 1.852vw; }
+    .nav a { font-size: 1.852vw; }
+}
+@media (width < 1080px) {
+    body { min-width: 0 !important; }
+    .project {
+        box-sizing: border-box;
+        width: min(94%, 920px);
+        padding: clamp(14px, 3vw, 26px);
+        margin: 24px auto;
+        background: rgba(6, 13, 21, .78);
+    }
+    .project .bili-wrapper { width: 100%; padding-bottom: 56.25%; }
+    .project-title { font-size: clamp(18px, 4.8vw, 25px); margin-bottom: 8px; }
+    .project-achievement { font-size: clamp(14px, 3.6vw, 16px); line-height: 1.65; text-wrap: balance; }
+    .project-content { font-size: 16px; line-height: 1.8; margin: 14px 0; }
+    .message-container { box-sizing: border-box; width: 94%; margin: 22px auto; padding: 3vw; }
+    .message-form { padding: clamp(14px, 4vw, 25px); }
+    .message-form h2, .messages-list h2 { font-size: clamp(18px, 4.8vw, 24px); }
+    .messages-header h2 { margin: 0; }
+    .messages-header { flex-wrap: wrap; gap: 10px; }
+
+    /* 搜索与常用站点仍保持左右两列，各分类独占一行。 */
+    .site-search, .tool-list { width: min(94%, 780px) !important; margin: 22px auto; }
+    .site-search table { width: 100% !important; border-spacing: 0; }
+    .site-search tr { display: grid; grid-template-columns: auto minmax(0,1fr) auto; gap: 5px; }
+    .site-search .form-group { margin: 0; }
+    .site-search :is(input,button,select) { box-sizing: border-box; width: auto; height: 44px; padding: 6px 10px; font-size: 16px; }
+    .site-search input[type=text] { width: 100%; }
+    .tool-list {
+        display: block;
+        min-width: 0 !important;
+        background: rgba(3,9,15,.74);
+        border-radius: 10px;
+        padding: 0 4vw 20px;
+        box-sizing: border-box;
+    }
+    .tool-list tbody { display: grid; grid-template-columns: repeat(2, minmax(0,1fr)); gap: 10px 2vw; }
+    .tool-list tr { display: contents; }
+    .tool-list th, .tool-list p:empty { display: none; }
+    .tool-list td:first-child { grid-column: 1/-1; display: contents; }
+    .tool-list p {
+        grid-column: 1/-1;
+        text-align: left !important;
+        font-size: clamp(16px, 3vw, 22px) !important;
+        padding: 22px 0 8px;
+        border-bottom: 1px solid #ffffff30;
+    }
+    .tool-list a {
+        font-size: clamp(13px, 3.62vw, 23px) !important;
+        gap: 2vw;
+        justify-content: flex-start !important;
+        min-height: 46px;
+    }
+    .tool-list img { width: clamp(27px, 8vw, 56px); height: clamp(27px, 8vw, 56px); object-fit: contain; }
+}
+@media (max-width: 759px) {
+    .project { margin: 16px auto; }
+}
+@media (orientation: landscape) and (max-height: 540px) {
+    .project .bili-wrapper {
+        width: min(100%, 145vh);
+        padding-bottom: min(56.25%, 81.5625vh);
+    }
+}

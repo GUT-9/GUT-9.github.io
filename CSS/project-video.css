@@ -1,0 +1,60 @@
+.video-cover, .video-cover img, .video-cover::after {
+    position: absolute;
+    inset: 0;
+    width: 100%;
+    height: 100%;
+}
+.video-cover { background: #0a141c; }
+.video-cover img { object-fit: cover; }
+.video-cover::after {
+    content: "";
+    background: linear-gradient(transparent 65%, #0005), #0002;
+}
+.video-cover span {
+    position: absolute;
+    inset: 0;
+    margin: auto;
+    display: grid;
+    place-items: center;
+    width: clamp(50px, 10vw, 76px);
+    aspect-ratio: 1;
+    border: 1px solid #ffffffac;
+    border-radius: 50%;
+    background: rgba(4, 20, 31, .75);
+    box-shadow: 0 3px 20px #0005;
+    z-index: 1;
+}
+.video-cover span::after {
+    content: "";
+    margin-left: 7%;
+    width: 31%;
+    aspect-ratio: .9;
+    background: white;
+    clip-path: polygon(0 0, 100% 50%, 0 100%);
+}
+.video-cover:is(:hover, :focus-visible) span { background: #006f94; border-color: #8fe6ff; }
+.video-status {
+    min-height: 34px;
+    display: flex;
+    flex-wrap: wrap;
+    align-items: center;
+    justify-content: center;
+    gap: 4px 14px;
+    margin: 5px 0 10px;
+    color: #ebf4fa;
+    font: 14px/1.6 system-ui, sans-serif;
+}
+.video-status span:empty { display: none; }
+.video-status button, .video-status a {
+    font: inherit;
+    color: #90dcff;
+    background: transparent;
+    border: none;
+    cursor: pointer;
+    padding: 6px 0;
+}
+.video-status :is(a, button):hover { text-decoration: underline; }
+@media (max-width: 590px) {
+    .project-achievement .award-separator { display: none; }
+    .project-achievement .award-cup { display: block; }
+}

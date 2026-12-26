@@ -85,9 +85,13 @@
 
 <head>
     <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
     <title>九维的个人主页</title>
     <link rel="stylesheet" type="text/css" href="CSS/MyStyle.css"/>
     <link rel="shortcut icon" type="image/x-icon" href="img/MyImage/GUT9.jpg" media="screen">
+    <link rel="stylesheet" href="CSS/subpages.css">
+    <link rel="stylesheet" href="CSS/project-video.css">
+    <script defer src="scripts/project-video.js"></script>
 </head>
 
 <body background="img/BG.JPG" style="min-width: 1080px;background-repeat:no-repeat;background-attachment:fixed;background-size:cover;background-position:center;">
@@ -108,7 +112,7 @@
                             <a href="tool.html">工具</a>
                         </li>
                         <li>
-                            <a href="My_project.html">项目经历</a>
+                            <a aria-current="page" href="My_project.html">项目经历</a>
                         </li>
                         <li>
                             <a href="My_award.html">获奖经历</a>
@@ -129,11 +133,20 @@
 <!-- 基于FFT的辨音识键奏乐系统项目 -->
 <div class="project">
     <div class="bili-wrapper">
-        <iframe src="//player.bilibili.com/player.html?isOutside=true&aid=489546899&bvid=BV1jN41187p9&cid=1229115532&p=1&high_quality=1&autoplay=0"
+        <a class="video-cover" href="https://www.bilibili.com/video/BV1jN41187p9/" target="_blank" rel="noopener" aria-label="播放基于FFT的辨音识键奏乐系统">
+            <img src="img/fft-cover.jpg" alt="基于FFT的辨音识键奏乐系统演示" loading="eager">
+            <span aria-hidden="true"></span>
+        </a>
+        <template><iframe src="https://player.bilibili.com/player.html?isOutside=true&aid=489546899&bvid=BV1jN41187p9&cid=1229115532&p=1&high_quality=1&autoplay=1" title="基于FFT的辨音识键奏乐系统" allow="autoplay; fullscreen"
                 scrolling="no"
                 frameborder="no"
                 allowfullscreen="true">
-        </iframe>
+        </iframe></template>
+    </div>
+    <div class="video-status">
+        <span role="status"></span>
+        <button type="button" hidden>重新加载</button>
+        <a href="https://www.bilibili.com/video/BV1jN41187p9/" target="_blank" rel="noopener">在哔哩哔哩观看 ↗</a>
     </div>
 
     <div class="project-title">
@@ -141,7 +154,7 @@
     </div>
 
     <div class="project-achievement">
-        全国大学生电子设计竞赛全国一等奖 · 湖北省TI杯（特等奖）
+        全国大学生电子设计竞赛全国一等奖 <span class="award-separator">·</span> <span class="award-cup">湖北省TI杯（特等奖）</span>
     </div>
 
     <div class="project-content">
@@ -162,11 +175,20 @@
 <!-- 三子棋游戏装置项目 -->
 <div class="project">
     <div class="bili-wrapper" >
-        <iframe src="//player.bilibili.com/player.html?isOutside=true&aid=115688970716161&bvid=BV1sJ2DBvEBZ&cid=34615461449&p=1"
+        <a class="video-cover" href="https://www.bilibili.com/video/BV1sJ2DBvEBZ/" target="_blank" rel="noopener" aria-label="播放三子棋游戏装置">
+            <img src="img/chess-cover.jpg" alt="三子棋游戏装置演示" loading="lazy">
+            <span aria-hidden="true"></span>
+        </a>
+        <template><iframe src="https://player.bilibili.com/player.html?isOutside=true&aid=115688970716161&bvid=BV1sJ2DBvEBZ&cid=34615461449&p=1&autoplay=1" title="三子棋游戏装置" allow="autoplay; fullscreen"
                 scrolling="no"
                 frameborder="no"
                 allowfullscreen="true">
-        </iframe>
+        </iframe></template>
+    </div>
+    <div class="video-status">
+        <span role="status"></span>
+        <button type="button" hidden>重新加载</button>
+        <a href="https://www.bilibili.com/video/BV1sJ2DBvEBZ/" target="_blank" rel="noopener">在哔哩哔哩观看 ↗</a>
     </div>
 
     <div class="project-title">

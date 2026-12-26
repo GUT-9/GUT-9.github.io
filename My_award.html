@@ -54,6 +54,9 @@
     <title>九维的个人主页</title>
     <link rel="stylesheet" type="text/css" href="CSS/MyStyle.css"/>
     <link rel="shortcut icon"type="image/x-icon" href="img/MyImage/GUT9.jpg" media="screen">
+    <link rel="stylesheet" href="CSS/subpages.css">
+    <link rel="stylesheet" href="CSS/awards.css">
+    <script defer src="scripts/awards.js"></script>
 </head>
 <body background="img/BG.JPG"style="min-width: 1080px;background-repeat:no-repeat;background-attachment:fixed;background-size:cover;background-position:center;"> <!--style内为样式,最后一个为居中-->
 <div class="nav">
@@ -76,7 +79,7 @@
                             <a href="My_project.html">项目经历</a>
                         </li>
                         <li>
-                            <a href="My_award.html">获奖经历</a>
+                            <a aria-current="page" href="My_award.html">获奖经历</a>
                         </li>
                         <li>
                             <a href="https://github.com/GUT-9" target="_blank">GitHub</a>
@@ -91,8 +94,14 @@
     </div>
 </div>
 
-<div class="award award6">
-    <img src="img/MyImage/award/2026电赛本科组省一.jpg"
+<nav class="years" aria-label="按获奖年份定位">
+    <a href="#year-2026">2026</a>
+    <a href="#year-2024">2024</a>
+    <a href="#year-2023">2023</a>
+</nav>
+
+<div id="year-2026" class="award award6">
+    <img src="img/MyImage/award/2026电赛本科组省一.jpg" width="720" height="513"
          style="max-width: 75%;height: auto;width: 75%;"
          loading="lazy"
          alt="全国大学生电子设计竞赛湖北赛区本科组一等奖">
@@ -102,50 +111,62 @@
     <span style="color:#fff;font-size:12px;">2026.8</span>
 </div>
 
-<div class="award_zjyn" style="flex: 1;margin: 0 10px;text-align: center;margin-top:50px;">
-    <img src="img/MyImage/award/职业技能大赛.png" style="max-width: 75%;height: auto;width: 40%;" alt="在世界职业院校技能大赛中获得银奖">
+<div id="year-2024" class="award_zjyn" style="flex: 1;margin: 0 10px;text-align: center;margin-top:50px;">
+    <img src="img/MyImage/award/职业技能大赛.png" width="720" height="1080" style="max-width: 75%;height: auto;width: 40%;" alt="在世界职业院校技能大赛中获得银奖">
     <p style="font-size: 35px;color: #FFF;margin-top: 10px;">在世界职业院校技能大赛中<br>获得银奖</p>
     <span style="color: #fff; ">2024.10</span>
 </div>
 
 <div class="award award5">
-    <img src="img/MyImage/award/数模省二.png" style="max-width: 75%;height: auto;width: 75%;" loading="lazy" alt=""> <!--懒惰加载方式仅加载当前可见的-->
+    <img src="img/MyImage/award/数模省二.png" width="720" height="510" style="max-width: 75%;height: auto;width: 75%;" loading="lazy" alt="全国大学生数学建模竞赛湖北省二等奖"> <!--懒惰加载方式仅加载当前可见的-->
     <p style="font-size: 35px;color: #FFF;margin-top: 10px;">在全国大学生数学建模竞赛中<br>获得湖北省二等奖</p>
     <span style="color:#fff;font-size:12px;">2024.9</span>
 </div>
 
 <div class="award award4">
-    <img src="img/MyImage/award/2024电赛本科组省三.jpg" style="max-width: 75%;height: auto;width: 75%;" loading="lazy"> <!--懒惰加载方式仅加载当前可见的-->
+    <img src="img/MyImage/award/2024电赛本科组省三.jpg" width="1648" height="1156" style="max-width: 75%;height: auto;width: 75%;" loading="lazy" alt="全国大学生电子设计竞赛湖北赛区本科组三等奖"> <!--懒惰加载方式仅加载当前可见的-->
     <p style="font-size: 35px;color: #FFF;margin-top: 10px;">在全国大学生电子设计竞赛（湖北赛区TI杯）中<br>获得本科组三等奖</p>
     <span style="color:#fff;font-size:12px;">2024.8</span>
 </div>
 
-<div class="award award3">
-    <img src="img/MyImage/award/shumu.png" style="max-width: 75%;height: auto;width: 75%;" loading="lazy" alt="全国大学生数学建模竞赛全国二等奖">
+<div id="year-2023" class="award award3">
+    <img src="img/MyImage/award/shumu.png" width="1280" height="856" style="max-width: 75%;height: auto;width: 75%;" loading="lazy" alt="全国大学生数学建模竞赛全国二等奖">
     <p style="font-size: 35px;color: #FFF;margin-top: 10px;">在全国大学生数学建模竞赛中<br>获得全国二等奖</p>
     <span style="color:#fff;font-size:12px;">2023.9</span>
 </div>
 
 <div class="award award2">
-    <img src="img/MyImage/award/TI发言.png" loading="lazy" alt="全国大学生电子设计竞赛湖北省TI杯获奖代表发言">
+    <img src="img/MyImage/award/TI发言.png" width="1280" height="674" loading="lazy" alt="全国大学生电子设计竞赛湖北省TI杯获奖代表发言">
     <p>在全国大学生电子设计竞赛中<br>获得湖北省TI杯<br>并作为获奖代表发言</p>
     <span style="color:#fff;font-size:12px;">2023.10</span>
 </div>
 
 <div class="award award1">
-    <img src="img/MyImage/award/TIGNo1.jpg" loading="lazy" alt="全国大学生电子设计竞赛全国一等奖">
-    <img src="img/MyImage/award/TI杯抠图后.png" style="width: 30%;" loading="lazy" alt="湖北省TI杯">
+    <img src="img/MyImage/award/TIGNo1.jpg" width="1071" height="750" loading="lazy" alt="全国大学生电子设计竞赛全国一等奖">
+    <img src="img/MyImage/award/TI杯抠图后.png" width="720" height="1280" style="width: 30%;" loading="lazy" alt="湖北省TI杯">
     <p>在全国大学生电子设计竞赛中<br>获全国一等奖兼湖北省TI杯</p>
     <span style="color:#fff;font-size:12px;">2023.8</span>
 </div>
 
 <div class="award_dgb" style="flex: 1;margin: 0 10px;text-align: center;margin-top:50px;">
-    <img src="img/MyImage/award/dgb.jpg" style="max-width: 75%;height: auto;width: 35%;" loading="lazy" alt="全国大学生电工数学建模竞赛全国三等奖">
+    <img src="img/MyImage/award/dgb.jpg" width="1280" height="1811" style="max-width: 75%;height: auto;width: 35%;" loading="lazy" alt="全国大学生电工数学建模竞赛全国三等奖">
     <p style="font-size: 35px;color: #FFF;margin-top: 10px;">在全国大学生电工数学建模竞赛中<br>获得本科组全国三等奖</p>
     <span style="color:#fff;font-size:12px;">2023.5</span>
 </div>
 
 
+
+<dialog class="viewer" aria-label="获奖图片预览">
+    <div class="viewer-controls">
+        <button type="button" data-action="prev" aria-label="上一张">‹</button>
+        <span aria-live="polite"></span>
+        <button type="button" data-action="next" aria-label="下一张">›</button>
+        <button type="button" data-action="zoom">放大</button>
+        <button type="button" data-action="close" aria-label="关闭" autofocus>×</button>
+    </div>
+    <div class="viewer-stage"><img alt=""></div>
+    <p></p>
+</dialog>
 
 <div class="foot" style="width: 100%; padding: 10px 0; font-size: 12px;">    <div style="
     text-align: center;
